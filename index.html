@@ -3,21 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Máscara Contra Corazón | Luis Vázquez</title>
-  <!-- Ícono de ring de lucha libre para la pestaña del navegador (Favicon SVG) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='%23f3e6cc' stroke='%231d1815' stroke-width='4'/%3E%3Cpolygon points='12,34 32,24 52,34 32,46' fill='%23e4d1ae' stroke='%231d1815' stroke-width='2.5'/%3E%3Cpolygon points='12,34 32,46 32,54 12,42' fill='%23b9261c' stroke='%231d1815' stroke-width='2.5'/%3E%3Cpolygon points='52,34 32,46 32,54 52,42' fill='%236b161d' stroke='%231d1815' stroke-width='2.5'/%3E%3Cpolyline points='12,20 32,12 52,20' fill='none' stroke='%23b9261c' stroke-width='2'/%3E%3Cpolyline points='12,25 32,17 52,25' fill='none' stroke='%231d1815' stroke-width='2'/%3E%3Cpolyline points='12,30 32,22 52,30' fill='none' stroke='%23d99b26' stroke-width='2'/%3E%3Cpolyline points='12,20 32,30 52,20' fill='none' stroke='%23b9261c' stroke-width='2'/%3E%3Cpolyline points='12,25 32,35 52,25' fill='none' stroke='%231d1815' stroke-width='2'/%3E%3Cpolyline points='12,30 32,40 52,30' fill='none' stroke='%23d99b26' stroke-width='2'/%3E%3Crect x='10' y='16' width='4' height='26' fill='%231d1815'/%3E%3Crect x='50' y='16' width='4' height='26' fill='%231d1815'/%3E%3Crect x='30' y='10' width='4' height='16' fill='%231d1815'/%3E%3Crect x='30' y='28' width='4' height='26' fill='%231d1815'/%3E%3C/svg%3E">
+  <title>Busco Pareja de Relevos Mixtos | Luis Vázquez</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rye&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --paper: #f3e6cc;
-      --paper-shade: #e4d1ae;
-      --ink-dark: #1d1815;
-      --red-ink: #b9261c;
-      --wine-ink: #6b161d;
-      --gold-ink: #d99b26;
-      --teal-ink: #22544b;
+      --bg-paper: #F6EFE0;
+      --bg-card: #FFFDF7;
+      --crimson: #C8102E;
+      --crimson-dark: #9B0B22;
+      --gold: #D4AF37;
+      --gold-light: #F3D97E;
+      --ink: #111111;
+      --ink-soft: #2E2A25;
+      --border-thick: 4px solid var(--ink);
+      --border-thin: 2px solid var(--ink);
     }
 
     * {
@@ -27,689 +28,564 @@
     }
 
     body {
-      background-color: #181412;
-      background-image:
-        repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 8px);
-      color: var(--ink-dark);
-      font-family: 'Courier Prime', monospace;
-      padding: 16px 10px 44px;
+      background-color: #1A1614;
+      background-image: radial-gradient(#2C2520 1px, transparent 1px);
+      background-size: 16px 16px;
+      color: var(--ink);
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.5;
+      padding: 14px;
     }
 
-    /* Marco exterior estilo cartel de lucha libre tradicional */
-    .poster-frame {
-      max-width: 490px;
+    .poster-wrapper {
+      max-width: 780px;
       margin: 0 auto;
-      background: repeating-linear-gradient(
-        90deg,
-        var(--red-ink) 0px,
-        var(--red-ink) 14px,
-        var(--paper) 14px,
-        var(--paper) 28px
-      );
-      padding: 10px;
-      border: 3px solid var(--ink-dark);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
-    }
-
-    /* Hoja interna de papel cartel envejecido */
-    .poster-body {
-      background-color: var(--paper);
+      background-color: var(--bg-paper);
       background-image:
-        radial-gradient(rgba(110, 82, 48, 0.16) 1px, transparent 0),
-        radial-gradient(circle at center, rgba(255,255,255,0.35) 0%, rgba(182, 152, 108, 0.32) 100%);
-      background-size: 16px 16px, 100% 100%;
-      border: 4px solid var(--ink-dark);
-      padding: 16px 14px 22px;
-      position: relative;
-      overflow: hidden;
+        radial-gradient(rgba(17, 17, 17, 0.04) 1px, transparent 0),
+        linear-gradient(180deg, rgba(255, 253, 247, 0.45) 0%, rgba(235, 222, 196, 0.55) 100%);
+      background-size: 12px 12px, 100% 100%;
+      border: 6px solid var(--ink);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      padding: 10px;
     }
 
-    /* Barra superior tipo cartel antiguo */
+    .poster-inner {
+      border: 3px solid var(--crimson);
+      padding: 18px 16px;
+      position: relative;
+    }
+
+    /* Corner Stars */
+    .corner-star {
+      position: absolute;
+      font-size: 1.15rem;
+      color: var(--crimson);
+      line-height: 1;
+    }
+    .tl { top: 6px; left: 8px; }
+    .tr { top: 6px; right: 8px; }
+    .bl { bottom: 6px; left: 8px; }
+    .br { bottom: 6px; right: 8px; }
+
+    /* Top Arena Banner */
     .top-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 4px solid var(--wine-ink);
-      border-bottom: 4px solid var(--wine-ink);
-      padding: 6px 4px;
-      margin-bottom: 10px;
-      font-family: 'Oswald', sans-serif;
-      font-weight: 700;
-      text-transform: uppercase;
+      border-bottom: var(--border-thick);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+      font-family: 'Anton', sans-serif;
       letter-spacing: 1px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
-    .top-bar .left-tag {
-      font-size: 0.84rem;
-      color: var(--wine-ink);
-      line-height: 1.1;
+    .badge-live {
+      background: var(--crimson);
+      color: #FFFDF7;
+      padding: 3px 10px;
+      border: 2px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
     }
 
-    .top-bar .right-tag {
+    /* Main Poster Header */
+    .hero-header {
+      text-align: center;
+      border-bottom: var(--border-thick);
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+
+    .kicker {
       font-family: 'Anton', sans-serif;
-      font-size: 1.5rem;
-      color: var(--red-ink);
-      line-height: 1;
-      text-align: right;
-    }
-
-    /* Cinta roja inclinada */
-    .ribbon-banner {
-      background: var(--red-ink);
-      color: var(--paper);
-      border: 2.5px solid var(--ink-dark);
-      box-shadow: 4px 4px 0 var(--ink-dark);
-      padding: 8px 10px;
-      text-align: center;
-      transform: rotate(-1.5deg);
-      margin: 8px 4px 14px;
-    }
-
-    .ribbon-banner .kicker {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.78rem;
+      color: var(--crimson);
       letter-spacing: 2px;
+      font-size: 0.95rem;
       text-transform: uppercase;
-      color: #ffdf8e;
-      display: block;
-    }
-
-    .ribbon-banner h1 {
-      font-family: 'Anton', sans-serif;
-      font-size: 2.45rem;
-      line-height: 1;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      text-shadow: 3px 3px 0 var(--ink-dark);
-      margin-top: 2px;
-    }
-
-    .stars-strip {
-      text-align: center;
-      font-size: 0.8rem;
-      letter-spacing: 2px;
-      color: var(--wine-ink);
-      font-weight: 700;
-      margin: 8px 0;
-      border-top: 2px solid var(--ink-dark);
-      border-bottom: 2px solid var(--ink-dark);
-      padding: 4px 0;
-    }
-
-    /* Escenario central con luchadores clásicos ilustrados */
-    .arena-clash {
-      display: grid;
-      grid-template-columns: 72px 1fr 72px;
-      align-items: center;
-      gap: 4px;
-      margin: 12px 0;
-      position: relative;
-    }
-
-    .wrestler-art {
-      width: 100%;
-      height: auto;
-      filter: drop-shadow(2px 3px 0 rgba(29, 24, 21, 0.35));
-    }
-
-    .clash-center {
-      text-align: center;
-      z-index: 2;
-    }
-
-    .clash-role {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.76rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      background: var(--ink-dark);
-      color: var(--paper);
-      padding: 2px 8px;
-      display: inline-block;
-      border: 1.5px solid var(--red-ink);
       margin-bottom: 4px;
     }
 
-    .clash-name {
-      font-family: 'Anton', sans-serif;
-      font-size: 2.15rem;
-      line-height: 0.98;
-      color: var(--wine-ink);
+    h1.main-title {
+      font-family: 'Rye', serif;
+      font-size: clamp(1.85rem, 6vw, 3.1rem);
+      line-height: 1.08;
+      color: var(--ink);
       text-transform: uppercase;
-      text-shadow: 2px 2px 0 rgba(217, 155, 38, 0.45);
+      text-shadow: 2px 2px 0 var(--gold);
+      margin-bottom: 10px;
     }
 
-    .vs-pill {
-      background: var(--red-ink);
-      color: var(--paper);
-      font-family: 'Anton', sans-serif;
-      font-size: 0.95rem;
-      letter-spacing: 2.5px;
-      padding: 2px 10px;
-      margin: 6px auto;
+    .subtitle-ribbon {
       display: inline-block;
-      border: 2px solid var(--ink-dark);
-    }
-
-    .clash-opponent {
+      background: var(--ink);
+      color: var(--gold-light);
       font-family: 'Anton', sans-serif;
-      font-size: 1.7rem;
-      line-height: 1;
-      color: var(--red-ink);
+      letter-spacing: 1.5px;
+      font-size: clamp(0.9rem, 2.8vw, 1.1rem);
+      padding: 6px 16px;
+      border: 2px solid var(--crimson);
       text-transform: uppercase;
     }
 
-    .clash-tagline {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.84rem;
+    /* Intro Box */
+    .intro-card {
+      background: var(--bg-card);
+      border: var(--border-thick);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .intro-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: var(--border-thin);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    .intro-header h2 {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
-      color: var(--ink-dark);
-      margin-top: 4px;
+    }
+
+    .age-tag {
+      background: var(--gold);
+      color: var(--ink);
       font-weight: 700;
-    }
-
-    /* Caja de presentación + Tip para romper el hielo */
-    .intro-box {
-      background: rgba(255, 255, 255, 0.38);
-      border: 2px solid var(--ink-dark);
-      padding: 11px 12px;
       font-size: 0.85rem;
-      margin: 10px 0 12px;
+      padding: 3px 10px;
+      border: 2px solid var(--ink);
     }
 
-    .intro-box p {
-      margin-bottom: 8px;
+    .intro-card p {
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
     }
 
-    .intro-box p:last-child {
+    .intro-card p:last-child {
       margin-bottom: 0;
     }
 
-    .icebreaker-tip {
-      background: var(--paper-shade);
-      border-left: 4px solid var(--red-ink);
-      padding: 8px 10px;
-      font-size: 0.82rem;
+    .icebreaker-note {
+      background: #F4EAD2;
+      border-left: 4px solid var(--crimson);
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      margin-top: 10px;
     }
 
-    /* Contador de cumpleaños tipo boleto */
-    .ticket-bday {
-      background: var(--wine-ink);
-      color: var(--paper);
-      border: 3px solid var(--ink-dark);
-      box-shadow: 4px 4px 0 var(--ink-dark);
-      padding: 12px 10px;
-      text-align: center;
-      margin-bottom: 16px;
-    }
-
-    .ticket-bday-head {
+    /* Section Headings */
+    .section-banner {
+      background: var(--crimson);
+      color: #FFFDF7;
       font-family: 'Anton', sans-serif;
       font-size: 1.25rem;
       letter-spacing: 1.5px;
-      color: #ffdf8e;
       text-transform: uppercase;
-    }
-
-    .ticket-bday-sub {
-      font-size: 0.78rem;
-      margin: 2px 0 8px;
-      color: #f3e6cc;
-    }
-
-    .cd-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-    }
-
-    .cd-unit {
-      background: var(--paper);
-      color: var(--ink-dark);
-      border: 2px solid var(--ink-dark);
-      padding: 6px 2px;
-    }
-
-    .cd-unit span {
-      display: block;
-      font-family: 'Anton', sans-serif;
-      font-size: 1.55rem;
-      line-height: 1;
-      color: var(--red-ink);
-    }
-
-    .cd-unit small {
-      font-size: 0.65rem;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
-    /* Sección de Cartelera de Citas */
-    .section-ribbon {
-      background: var(--ink-dark);
-      color: var(--paper);
-      font-family: 'Anton', sans-serif;
-      font-size: 1.2rem;
-      letter-spacing: 2px;
       text-align: center;
-      padding: 5px 10px;
-      text-transform: uppercase;
-      margin: 14px 0 10px;
+      padding: 7px 12px;
+      border: var(--border-thick);
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-bottom: 16px;
+    }
+
+    /* Cartelera / Plans Grid */
+    .matches-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 640px) {
+      .matches-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
     }
 
     .match-card {
-      border: 2px solid var(--ink-dark);
-      background: rgba(255, 255, 255, 0.25);
-      padding: 10px 12px;
-      margin-bottom: 10px;
-    }
-
-    .match-card-top {
+      background: var(--bg-card);
+      border: var(--border-thick);
+      box-shadow: 4px 4px 0 var(--ink);
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1.5px dashed var(--ink-dark);
-      padding-bottom: 4px;
-      margin-bottom: 6px;
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      color: var(--red-ink);
-      font-weight: 700;
+      flex-direction: column;
+      overflow: hidden;
     }
 
-    .match-card h3 {
+    .match-img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-bottom: var(--border-thick);
+      display: block;
+    }
+
+    .match-body {
+      padding: 12px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .caida-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--gold);
+      color: var(--ink);
       font-family: 'Anton', sans-serif;
-      font-size: 1.3rem;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border: 2px solid var(--ink);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .match-body h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      line-height: 1.2;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .match-body p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+
+    /* Flags & Ficha Técnica */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 640px) {
+      .two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-box {
+      background: var(--bg-card);
+      border: var(--border-thick);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 14px;
+    }
+
+    .info-box h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.1rem;
       letter-spacing: 0.8px;
       text-transform: uppercase;
-      color: var(--ink-dark);
-      margin-bottom: 3px;
-    }
-
-    .match-card p {
-      font-size: 0.82rem;
-      line-height: 1.45;
-    }
-
-    /* Evento Especial Rey Mysterio CDMX */
-    .special-tour-card {
-      border: 2.5px solid var(--red-ink);
-      background: rgba(185, 38, 28, 0.08);
-    }
-
-    /* Ficha técnica con máscara ilustrada */
-    .specs-grid {
-      display: grid;
-      grid-template-columns: 1fr 78px;
-      gap: 10px;
+      border-bottom: var(--border-thin);
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      display: flex;
       align-items: center;
-      border-top: 3px solid var(--ink-dark);
-      border-bottom: 3px solid var(--ink-dark);
-      padding: 10px 2px;
-      margin: 12px 0;
-      font-size: 0.81rem;
+      gap: 6px;
     }
 
-    .specs-grid p {
-      margin-bottom: 6px;
+    .flag-list {
+      list-style: none;
+      font-size: 0.92rem;
     }
 
-    .specs-grid p:last-child {
+    .flag-list li {
+      margin-bottom: 8px;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .flag-list li:last-child {
       margin-bottom: 0;
     }
 
-    /* Botón principal Instagram (claro, reconocible y estilo retro-táctil) */
-    .cta-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      width: 100%;
-      background: linear-gradient(180deg, #d12f23 0%, #9e1c14 100%);
-      color: #fff8eb;
-      text-decoration: none;
-      padding: 14px 16px;
-      border-radius: 14px;
-      border: 3px solid var(--ink-dark);
-      box-shadow: 0 6px 0 var(--ink-dark), 0 10px 18px rgba(0, 0, 0, 0.35);
-      margin: 18px 0 10px;
-      transition: transform 0.1s ease, box-shadow 0.1s ease;
-      cursor: pointer;
+    .flag-list li::before {
+      content: "★";
+      position: absolute;
+      left: 0;
+      color: var(--crimson);
+      font-weight: bold;
     }
 
-    .cta-btn:hover {
-      background: linear-gradient(180deg, #df3629 0%, #ad2017 100%);
+    .ficha-box {
+      background: var(--bg-card);
+      border: var(--border-thick);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 14px;
+      margin-bottom: 22px;
     }
 
-    .cta-btn:active {
-      transform: translateY(4px);
-      box-shadow: 0 2px 0 var(--ink-dark), 0 4px 8px rgba(0, 0, 0, 0.3);
+    .ficha-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      font-size: 0.93rem;
     }
 
-    .cta-btn-icon {
-      flex-shrink: 0;
-      width: 34px;
-      height: 34px;
-      background: var(--paper);
-      color: var(--ink-dark);
-      border: 2px solid var(--ink-dark);
-      border-radius: 9px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    @media (min-width: 640px) {
+      .ficha-grid {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
-    .cta-btn-text {
-      text-align: left;
-      flex-grow: 1;
-    }
-
-    .cta-btn-main {
-      display: block;
-      font-family: 'Anton', sans-serif;
-      font-size: 1.35rem;
-      letter-spacing: 1.2px;
-      line-height: 1.05;
+    .ficha-item strong {
+      color: var(--crimson-dark);
       text-transform: uppercase;
-      text-shadow: 2px 2px 0 var(--ink-dark);
+      font-size: 0.85rem;
+      letter-spacing: 0.4px;
     }
 
-    .cta-btn-sub {
-      display: block;
-      font-family: 'Courier Prime', monospace;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #ffdf8e;
-      margin-top: 2px;
+    /* Main CTA */
+    .cta-section {
+      text-align: center;
+      background: var(--gold-light);
+      border: var(--border-thick);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 18px 14px;
+      margin-bottom: 24px;
     }
 
-    .cta-btn-arrow {
-      flex-shrink: 0;
+    .cta-section p {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .btn-ig {
+      display: inline-block;
+      background: var(--crimson);
+      color: #FFFDF7;
       font-family: 'Anton', sans-serif;
-      font-size: 1.4rem;
-      background: var(--gold-ink);
-      color: var(--ink-dark);
-      border: 2px solid var(--ink-dark);
-      border-radius: 8px;
-      padding: 2px 9px;
-      line-height: 1.2;
-    }
-
-    /* Notas las de costumbre (Servicios Web) */
-    .footer-notes {
-      margin-top: 16px;
-      border: 2px solid var(--ink-dark);
-      background: var(--paper-shade);
-      padding: 10px 12px;
-    }
-
-    .footer-notes h4 {
-      font-family: 'Anton', sans-serif;
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       letter-spacing: 1px;
       text-transform: uppercase;
-      color: var(--ink-dark);
+      text-decoration: none;
+      padding: 12px 24px;
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+
+    .btn-ig:hover, .btn-ig:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+      background: var(--crimson-dark);
+    }
+
+    .cta-sub {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* B2B / Dev Footer */
+    .dev-footer {
+      background: var(--ink);
+      color: var(--bg-paper);
+      border: 3px solid var(--gold);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .dev-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .dev-footer h4 {
+      font-family: 'Anton', sans-serif;
+      color: var(--gold-light);
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
       margin-bottom: 4px;
     }
 
-    .footer-notes p {
-      font-size: 0.79rem;
-      margin-bottom: 8px;
+    .dev-footer p {
+      font-size: 0.88rem;
+      color: #E5DEC9;
     }
 
-    .footer-notes a {
+    .btn-dev {
       display: inline-block;
-      background: var(--ink-dark);
-      color: var(--paper);
-      text-decoration: none;
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.8rem;
-      letter-spacing: 1px;
-      padding: 4px 10px;
+      background: var(--gold);
+      color: var(--ink);
+      font-family: 'Anton', sans-serif;
+      font-size: 0.98rem;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
+      text-decoration: none;
+      padding: 10px 16px;
+      border: 2px solid #FFFDF7;
+      white-space: nowrap;
+      text-align: center;
+    }
+
+    .btn-dev:hover {
+      background: var(--gold-light);
     }
   </style>
 </head>
 <body>
+  <main class="poster-wrapper">
+    <div class="poster-inner">
+      <span class="corner-star tl">★</span>
+      <span class="corner-star tr">★</span>
+      <span class="corner-star bl">★</span>
+      <span class="corner-star br">★</span>
 
-  <div class="poster-frame">
-    <main class="poster-body">
-
-      <!-- BARRA SUPERIOR TIPO CARTEL ANTIGUO -->
+      <!-- Top Arena Strip -->
       <div class="top-bar">
-        <div class="left-tag">
-          LUCHA LIBRE TRADICIONAL<br>
-          GUADALAJARA, JALISCO
-        </div>
-        <div class="right-tag">
-          EN VIVO<br>
-          <span style="font-size: 0.82rem; color: var(--ink-dark);">SIN LÍMITE DE TIEMPO</span>
-        </div>
+        <span>Lucha Libre &amp; Cotorreo • Guadalajara, Jal.</span>
+        <span class="badge-live">Sin Límite de Tiempo</span>
       </div>
 
-      <!-- TÍTULO PRINCIPAL CON GANCHO -->
-      <div class="ribbon-banner">
-        <span class="kicker">★ Función Especial de Rompehielos ★</span>
-        <h1>MÁSCARA CONTRA CORAZÓN</h1>
-      </div>
+      <!-- Main Poster Headline -->
+      <header class="hero-header">
+        <div class="kicker">★ Función Especial de Rompehielos ★</div>
+        <h1 class="main-title">¡Busco Pareja de Relevos Mixtos!</h1>
+        <div class="subtitle-ribbon">Para quitar los campeonatos • Ruda o Técnica</div>
+      </header>
 
-      <div class="stars-strip">★ PERRO DEL MAL DESDE LA CUNA ★</div>
-
-      <!-- ESCENARIO CENTRAL CON LUCHADORES CLÁSICOS ILUSTRADOS -->
-      <section class="arena-clash">
-        <!-- Luchador Izquierdo -->
-        <svg class="wrestler-art" viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="60" cy="34" r="24" fill="#e9c46a" opacity="0.55"/>
-          <ellipse cx="60" cy="35" rx="14" ry="17" fill="#6b161d" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M51 31 Q55 28 58 31 M62 31 Q65 28 69 31" stroke="#f3e6cc" stroke-width="2.5" fill="none"/>
-          <ellipse cx="60" cy="43" rx="6" ry="4" fill="#d99b66"/>
-          <path d="M40 62 L18 42 L26 16 L36 18 L31 38 L46 52 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M80 62 L102 42 L94 16 L84 18 L89 38 L74 52 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M40 54 L80 54 L73 108 L47 108 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M47 106 L73 106 L70 126 L60 132 L50 126 Z" fill="#b9261c" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M49 125 L43 175 L55 175 L59 131 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M71 125 L77 175 L65 175 L61 131 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <rect x="40" y="172" width="16" height="28" rx="3" fill="#6b161d" stroke="#1d1815" stroke-width="2.5"/>
-          <rect x="64" y="172" width="16" height="28" rx="3" fill="#6b161d" stroke="#1d1815" stroke-width="2.5"/>
-        </svg>
-
-        <div class="clash-center">
-          <span class="clash-role">Bando Rudo</span>
-          <div class="clash-name">LUIS VÁZQUEZ</div>
-          <div class="vs-pill">BUSCA COMPAÑERA</div>
-          <div class="clash-opponent">RUDA O TÉCNICA</div>
-          <div class="clash-tagline">Para ir a las luchas toda la vida</div>
+      <!-- Intro Card -->
+      <section class="intro-card">
+        <div class="intro-header">
+          <h2>¡Hola! Soy Luis</h2>
+          <span class="age-tag">23 años (casi 24 • Capricornio)</span>
         </div>
-
-        <!-- Luchador Derecho -->
-        <svg class="wrestler-art" viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="60" cy="34" r="24" fill="#e9c46a" opacity="0.55"/>
-          <ellipse cx="60" cy="35" rx="14" ry="17" fill="#22544b" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M51 31 Q55 28 58 31 M62 31 Q65 28 69 31" stroke="#f3e6cc" stroke-width="2.5" fill="none"/>
-          <ellipse cx="60" cy="43" rx="6" ry="4" fill="#d99b66"/>
-          <path d="M40 62 L18 42 L26 16 L36 18 L31 38 L46 52 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M80 62 L102 42 L94 16 L84 18 L89 38 L74 52 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M40 54 L80 54 L73 108 L47 108 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M47 106 L73 106 L70 126 L60 132 L50 126 Z" fill="#1d1815" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M49 125 L43 175 L55 175 L59 131 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <path d="M71 125 L77 175 L65 175 L61 131 Z" fill="#d99b66" stroke="#1d1815" stroke-width="2.5"/>
-          <rect x="40" y="172" width="16" height="28" rx="3" fill="#22544b" stroke="#1d1815" stroke-width="2.5"/>
-          <rect x="64" y="172" width="16" height="28" rx="3" fill="#22544b" stroke="#1d1815" stroke-width="2.5"/>
-        </svg>
-      </section>
-
-      <!-- PRESENTACIÓN HONESTA + GUÍA PARA INTROVERTIDAS -->
-      <div class="intro-box">
         <p>
-          ¡Qué onda! Soy <strong>Luis</strong>. La verdad es que soy muy introvertido, me da pena hablarle a las mujeres y a veces me trabo; por eso hice esta chamarra para romper el hielo sin tener que hacer plática forzada.
+          La verdad es que soy introvertido y me da pena acercarme a hablarle a alguien en frío, así que armé esta página para romper el hielo sin plática forzada ni incomodidades.
         </p>
-        <div class="icebreaker-tip">
-          <strong>💡 Tip si tú también eres tímida:</strong> No necesitas pensar en qué decir. Mándame un simple <em>“👋”</em> o dime quién es tu luchador favorito y yo le sigo a la plática. (Y si eres mayor de <span class="age-inline">23</span> años, tampoco me asusto, adelante).
-        </div>
-      </div>
-
-      <!-- CONTADOR CÍCLICO DE CUMPLEAÑOS -->
-      <section class="ticket-bday">
-        <div class="ticket-bday-head" id="bday-title">🎟️ Cuenta Regresiva de Cumpleaños</div>
-        <div class="ticket-bday-sub" id="bday-text">Falta esto para mi cumpleaños (22 de diciembre):</div>
-        <div class="cd-grid" id="countdown">
-          <div class="cd-unit"><span id="days">00</span><small>Días</small></div>
-          <div class="cd-unit"><span id="hours">00</span><small>Hrs</small></div>
-          <div class="cd-unit"><span id="minutes">00</span><small>Min</small></div>
-          <div class="cd-unit"><span id="seconds">00</span><small>Seg</small></div>
+        <p>
+          Me encanta la lucha libre (incluso la extrema tipo Zona 23), pero fuera de la arena soy súper tranquilo, de planes relajados, caminar, escuchar música y pasarla bien sin tanto rollo.
+        </p>
+        <div class="icebreaker-note">
+          <strong>💡 Si también te da pena empezar la plática:</strong> No necesitas pensar gran cosa. Con un simple <em>“👋”</em>, decirme si eres ruda o técnica, o recomendarme una canción ya la armamos.
         </div>
       </section>
 
-      <!-- PROGRAMA DE CITAS DE LUJO -->
-      <div class="section-ribbon">★ Programa de Posibles Citas ★</div>
+      <!-- Cartelera / Plans -->
+      <div class="section-banner">★ Posibles Luchas (Planes Tranquilos) ★</div>
+      <section class="matches-grid">
+        <article class="match-card">
+          <img
+            class="match-img"
+            src="https://offloadmedia.feverup.com/guadalajarasecreta.com/wp-content/uploads/2023/02/27184423/Fotos-Wordpress-99.jpg"
+            alt="Caminata tranquila por calles de Guadalajara"
+          />
+          <div class="match-body">
+            <span class="caida-tag">1ra Caída • Cero Presión</span>
+            <h3>Caminar por el Centro</h3>
+            <p>Caminar tranqui, platicar de la vida, chacharear en el tianguis o tomar un tejuino sin prisa.</p>
+          </div>
+        </article>
 
-      <article class="match-card">
-        <div class="match-card-top">
-          <span>Relevos Australiano • Cita Estrella</span>
-          <span>1ra Caída</span>
+        <article class="match-card">
+          <img
+            class="match-img"
+            src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=700&q=80"
+            alt="Tacos callejeros mexicanos"
+          />
+          <div class="match-body">
+            <span class="caida-tag">2da Caída • Clásico</span>
+            <h3>Unos Buenos Tacos o Pulquería</h3>
+            <p>Salir por unos tacos de esquina o ir a platicar tranquilo a <em>La Última Lucha</em>.</p>
+          </div>
+        </article>
+
+        <article class="match-card">
+          <img
+            class="match-img"
+            src="https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=700&q=80"
+            alt="Animales en zoológico"
+          />
+          <div class="match-body">
+            <span class="caida-tag">3ra Caída • Buena Vibra</span>
+            <h3>Tarde de Zoológico o Luchas</h3>
+            <p>Ver animales en el zoológico o lanzarnos a gritarle a los luchadores en la arena.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Green Flags & Red Flags (Modo Tranquilo) -->
+      <section class="two-col">
+        <div class="info-box">
+          <h3>🟢 Mis Green Flags</h3>
+          <ul class="flag-list">
+            <li>Cero dramas ni rodeos: prefiero hablar las cosas claro para pasar un buen rato.</li>
+            <li>Buen anfitrión en la cocina: Cocino para mi gente cercana y armar buena comida casera.</li>
+            <li>Siempre hay tema de plática: entre las luchas, la tecnología y la música nunca falta de qué cotorrear.</li>
+          </ul>
         </div>
-        <h3>Martes de Glamour &amp; Tacos</h3>
-        <p>Ir a echar gritos a la arena un martes por la noche y cerrar con unos buenos tacos o una tejuchela saliendo de la función.</p>
-      </article>
 
-      <article class="match-card">
-        <div class="match-card-top">
-          <span>Lucha Semifinal de Campeonato</span>
-          <span>2da Caída</span>
+        <div class="info-box">
+          <h3>🚩 Mis Red Flags</h3>
+          <ul class="flag-list">
+            <li>Cuando empieza la función de luchas, por un rato solo existen las luchas.</li>
+            <li>A veces tardo en contestar el cel porque estoy estudiando o concentrado, pero siempre aviso.</li>
+            <li>Me clavo gritándole a los luchadores exóticos en vivo.</li>
+          </ul>
         </div>
-        <h3>Tarde de Estadio: Béisbol o Básquetbol</h3>
-        <p>Lanzarnos a ver un juego de los Charros o de baloncesto en el estadio, echando botana y disfrutando el ambiente en vivo.</p>
-      </article>
+      </section>
 
-      <article class="match-card">
-        <div class="match-card-top">
-          <span>Evento Especial • Mano a Mano</span>
-          <span>3ra Caída</span>
+      <!-- Ficha Técnica -->
+      <section class="ficha-box">
+        <div class="info-box" style="border:none; box-shadow:none; padding:0;">
+          <h3>📋 Ficha del Luchador</h3>
+          <div class="ficha-grid">
+            <div class="ficha-item"><strong>Oficio:</strong> Programador / Ing. en Sistemas (estudiando y armando proyectos).</div>
+            <div class="ficha-item"><strong>Ídolos del Ring:</strong> Perro Aguayo Jr., LA Park, La Parka, Rey Mysterio y Hechicero.</div>
+            <div class="ficha-item"><strong>Música y Gustos:</strong> Hip hop y de todo un poco, lectura, tiendas de tecnología y fútbol solo en estadio.</div>
+            <div class="ficha-item"><strong>Datos Extra:</strong> Tengo 6 tatuajes pequeños, una perrita súper cariñosa y nunca me han regalado un Hot Wheels.</div>
+          </div>
         </div>
-        <h3>Pulquería La Última Lucha &amp; Tianguis</h3>
-        <p>Caminar por el Centro o la Americana, chacharear máscaras en el tianguis, ir al cine o caerle a <em>Pulquería La Última Lucha</em> a platicar tranquilo.</p>
-      </article>
+      </section>
 
-      <article class="match-card special-tour-card">
-        <div class="match-card-top">
-          <span>★ Función de Gira • Invitación Abierta ★</span>
-          <span>12 de Junio</span>
-        </div>
-        <h3>Última Lucha de Rey Mysterio (CDMX)</h3>
-        <p>Buscando compañera de viaje para lanzarnos al Estadio Banorte (Azteca) en Ciudad de México a presenciar la despedida de una leyenda.</p>
-      </article>
+      <!-- Single Direct CTA -->
+      <section class="cta-section">
+        <p>¿Te dio curiosidad la chamarra o te late platicar sin compromiso?</p>
+        <a class="btn-ig" href="https://www.instagram.com/luisillo_vzq/" target="_blank" rel="noopener noreferrer">
+          Mándame un 👋 en @luisillo_vzq →
+        </a>
+        <span class="cta-sub">★ Toca el botón para ir directo a mi perfil ★</span>
+      </section>
 
-      <!-- FICHA TÉCNICA CON MÁSCARA ILUSTRADA -->
-      <section class="specs-grid">
+      <!-- Notas las de costumbre (B2B Responsive) -->
+      <footer class="dev-footer">
         <div>
-          <p><strong>EDAD:</strong> <span id="current-age">23</span> años (Guadalajara, Jal.).</p>
-          <p><strong>ÍDOLOS DEL RING:</strong> Perro Aguayo Jr., LA Park, La Parka, Lucha Brothers, Hechicero y Jack Cartwheel.</p>
-          <p><strong>FUERA DEL RING:</strong> Me gusta cocinar, los videojuegos, la música, el cine y mi perrita (ella sí es 100% técnica y súper cariñosa).</p>
-          <p><strong>OFICIO:</strong> Estudiante de Ingeniería y programador.</p>
+          <h4>¿Buscas página web?</h4>
+          <p>
+            ¿Escaneaste por curiosidad y te gustó este cartel digital? Soy programador: diseño páginas web responsivas, tarjetas con QR y sistemas a la medida para negocios o emprendimientos.
+          </p>
         </div>
-        <!-- Máscara clásica ilustrada -->
-        <svg viewBox="0 0 100 125" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <ellipse cx="50" cy="62" rx="38" ry="50" fill="#b9261c" stroke="#1d1815" stroke-width="4"/>
-          <path d="M50 12 L50 112" stroke="#1d1815" stroke-width="3" stroke-dasharray="5,4"/>
-          <path d="M18 48 Q34 34 48 48 Q34 62 18 48 Z" fill="#f3e6cc" stroke="#1d1815" stroke-width="3"/>
-          <path d="M82 48 Q66 34 52 48 Q66 62 82 48 Z" fill="#f3e6cc" stroke="#1d1815" stroke-width="3"/>
-          <ellipse cx="34" cy="48" rx="7" ry="4.5" fill="#1d1815"/>
-          <ellipse cx="66" cy="48" rx="7" ry="4.5" fill="#1d1815"/>
-          <ellipse cx="50" cy="84" rx="14" ry="10" fill="#f3e6cc" stroke="#1d1815" stroke-width="3"/>
-          <path d="M40 84 Q50 89 60 84" stroke="#1d1815" stroke-width="2.5" fill="none"/>
-          <polygon points="50,18 56,28 50,36 44,28" fill="#d99b26" stroke="#1d1815" stroke-width="2.5"/>
-        </svg>
-      </section>
-
-      <!-- BOTÓN INSTAGRAM -->
-      <!-- BOTÓN INSTAGRAM -->
-      <a href="https://www.instagram.com/luisillo_vzq/" target="_blank" rel="noopener" class="cta-btn">
-        <span class="cta-btn-icon" aria-hidden="true">
-          <!-- Ícono SVG oficial de Instagram -->
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-          </svg>
-        </span>
-        <span class="cta-btn-text">
-          <span class="cta-btn-main">Ir a mi Instagram</span>
-          <span class="cta-btn-sub">@luisillo_vzq • Mándame un 👋</span>
-        </span>
-        <span class="cta-btn-arrow" aria-hidden="true">→</span>
-      </a>
-      <p class="cta-caption">★ Toca el botón de arriba para abrir mi perfil y saludar ★</p>
-
-      <!-- NOTAS LAS DE COSTUMBRE -->
-      <footer class="footer-notes">
-        <h4>Notas las de costumbre:</h4>
-        <p>
-          ¿Entraste por curiosidad y te gustó este cartel digital? Soy programador y estudiante de ingeniería. Armo páginas web, tarjetas con QR y proyectos a la medida para negocios o emprendimientos.
-        </p>
-        <a href="https://www.instagram.com/luisillo_vzq/" target="_blank" rel="noopener">
-          Cotizar proyecto en @luisillo_vzq →
+        <a class="btn-dev" href="https://www.instagram.com/luisillo_vzq/" target="_blank" rel="noopener noreferrer">
+          Cotizar en @luisillo_vzq →
         </a>
       </footer>
-
-    </main>
-  </div>
-
-  <script>
-    const BIRTH_YEAR = 2002;
-    const BIRTH_MONTH = 11; // Diciembre
-    const BIRTH_DAY = 22;
-
-    function updateBirthdaySystem() {
-      const now = new Date();
-      const currentYear = now.getFullYear();
-      const isBirthdayToday =
-        now.getMonth() === BIRTH_MONTH && now.getDate() === BIRTH_DAY;
-
-      let age = currentYear - BIRTH_YEAR;
-      const hadBirthdayThisYear =
-        now.getMonth() > BIRTH_MONTH ||
-        (now.getMonth() === BIRTH_MONTH && now.getDate() >= BIRTH_DAY);
-      if (!hadBirthdayThisYear) {
-        age--;
-      }
-      document.getElementById("current-age").innerText = age;
-      document.querySelectorAll(".age-inline").forEach(el => el.innerText = age);
-
-      const titleEl = document.getElementById("bday-title");
-      const textEl = document.getElementById("bday-text");
-      const gridEl = document.getElementById("countdown");
-
-      if (isBirthdayToday) {
-        titleEl.innerText = `🎉 ¡HOY FESTEJO MIS ${age} AÑOS! 🎉`;
-        textEl.innerHTML =
-          "Hoy es <strong>22 de diciembre</strong>. Mándame mensaje para el saludo oficial.";
-        gridEl.style.display = "none";
-        return;
-      }
-
-      gridEl.style.display = "grid";
-      const nextBdayYear = hadBirthdayThisYear ? currentYear + 1 : currentYear;
-      const nextAge = nextBdayYear - BIRTH_YEAR;
-      const targetDate = new Date(nextBdayYear, BIRTH_MONTH, BIRTH_DAY, 0, 0, 0).getTime();
-
-      titleEl.innerText = `🎟️ Próxima Función: Mis ${nextAge} Años`;
-      textEl.innerHTML = `Cuenta regresiva para el <strong>22 de diciembre</strong>:`;
-
-      const distance = targetDate - now.getTime();
-      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-      document.getElementById("days").innerText = String(days).padStart(2, "0");
-      document.getElementById("hours").innerText = String(hours).padStart(2, "0");
-      document.getElementById("minutes").innerText = String(minutes).padStart(2, "0");
-      document.getElementById("seconds").innerText = String(seconds).padStart(2, "0");
-    }
-
-    updateBirthdaySystem();
-    setInterval(updateBirthdaySystem, 1000);
-  </script>
+    </div>
+  </main>
 </body>
 </html>
